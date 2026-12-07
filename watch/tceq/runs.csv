@@ -6,3 +6,4 @@ run_date,status,power_records,latest_month,nsr_records
 2026-11-16,complete,14.0,2026-11,4547.0
 2026-11-23,complete,22.0,2026-11,5204.0
 2026-11-30,failed,,,
+2026-12-07,failed,,,
